@@ -145,7 +145,7 @@ type entry struct {
 	seen bool
 
 	// waitingFor is the latest time the automation was due that it waited to act on. It isn't kept across a restart: a
-	// time it was waiting for before then is, afterwards, one that was missed. Only a time that is waited for and then
+	// time it was waiting for before then is, afterward, one that was missed. Only a time that is waited for and then
 	// runs out matches it, since a time that is acted on or given up on is not looked at again.
 	waitingFor time.Time
 }
