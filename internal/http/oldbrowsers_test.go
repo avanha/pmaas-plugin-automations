@@ -72,8 +72,8 @@ func TestStylesheets_WrapLongWordsWhereOverflowWrapAnywhereIsNotKnown(t *testing
 	}
 }
 
-// The colours of the new syntax (hsl(210 50% 50% / 0.5)) are not understood by Safari 9, which drops the whole declaration.
-func TestStylesheets_UseTheColourSyntaxWithCommas(t *testing.T) {
+// The colors of the new syntax (hsl(210 50% 50% / 0.5)) are not understood by Safari 9, which drops the whole declaration.
+func TestStylesheets_UseTheColorSyntaxWithCommas(t *testing.T) {
 	space := regexp.MustCompile(`(hsla?|rgba?)\([^),]*\s[^),]*\)`)
 
 	for name, css := range stylesheets(t) {

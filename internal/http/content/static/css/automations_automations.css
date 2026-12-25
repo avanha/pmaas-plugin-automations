@@ -17,7 +17,7 @@
     opacity: 0.8;
 }
 
-/* An automation is a card with a coloured edge, so how it is getting on reads at a glance down the page. Long text
+/* An automation is a card with a colored edge, so how it is getting on reads at a glance down the page. Long text
    wraps within the card rather than running out of it. */
 .entity-automations-automations .automation {
     border: 1px solid #c8c8c8;
